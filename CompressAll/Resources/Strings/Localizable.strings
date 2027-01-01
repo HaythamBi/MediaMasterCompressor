@@ -1,0 +1,76 @@
+/* 
+  Localizable.strings
+  CompressAll
+
+  Localization strings for CompressAll app
+*/
+
+// General
+"app_name" = "CompressAll";
+"ok" = "OK";
+"cancel" = "Cancel";
+"save" = "Save";
+"delete" = "Delete";
+"close" = "Close";
+"back" = "Back";
+"next" = "Next";
+"done" = "Done";
+"loading" = "Loading...";
+"error" = "Error";
+"success" = "Success";
+"warning" = "Warning";
+
+// Tabs
+"tab_home" = "Home";
+"tab_compression" = "Compress";
+"tab_settings" = "Settings";
+
+// Home Screen
+"home_title" = "Select Media";
+"home_empty_state" = "No media selected";
+"home_select_photos" = "Select Photos";
+"home_select_videos" = "Select Videos";
+"home_selected_count" = "%d items selected";
+"home_compress_button" = "Compress";
+"home_photo_access_denied" = "Photo Library access denied. Please enable in Settings.";
+
+// Compression Screen
+"compression_title" = "Compression";
+"compression_quality" = "Compression Quality";
+"compression_quality_high" = "High";
+"compression_quality_medium" = "Medium";
+"compression_quality_low" = "Low";
+"compression_custom" = "Custom";
+"compression_start" = "Start Compression";
+"compression_status" = "Compressing %d of %d";
+"compression_keep_originals" = "Keep Original Files";
+"compression_completed" = "Compression Completed";
+"compression_failed" = "Compression Failed";
+"compression_cancel_confirm" = "Are you sure you want to cancel compression?";
+"compression_savings" = "Space Saved: %@";
+"compression_estimated_space" = "Estimated Space Savings: %@";
+
+// Settings Screen
+"settings_title" = "Settings";
+"settings_default_quality" = "Default Compression Quality";
+"settings_default_keep_original" = "Default Keep Original";
+"settings_about" = "About";
+"settings_version" = "Version";
+"settings_help" = "Help";
+"settings_feedback" = "Send Feedback";
+"settings_privacy" = "Privacy Policy";
+"settings_clear_cache" = "Clear Cache";
+"settings_cache_cleared" = "Cache cleared successfully";
+
+// Errors
+"error_photo_access" = "Photo access denied. Please enable in Settings.";
+"error_compression_failed" = "Compression failed: %@";
+"error_file_save" = "Failed to save file: %@";
+"error_no_space" = "Not enough storage space";
+"error_unsupported_format" = "Unsupported file format";
+
+// Alerts
+"alert_delete_original_title" = "Delete Original Files?";
+"alert_delete_original_message" = "Original files will be permanently deleted. This cannot be undone.";
+"alert_compression_complete" = "Compression Complete";
+"alert_compression_complete_message" = "All items have been compressed. You saved %@ of storage space.";

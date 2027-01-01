@@ -1,0 +1,48 @@
+//
+//  Product.xcconfig
+//  CompressAll
+//
+//  Configuration file for Xcode product settings
+//
+
+// Product Identifier
+PRODUCT_BUNDLE_IDENTIFIER = com.compressall.app
+
+// App Display Name
+PRODUCT_NAME = CompressAll
+
+// Development Team ID (Xcode will manage this via "Signing & Capabilities" if empty here)
+// DEVELOPMENT_TEAM = 
+
+// iOS Deployment Target - Minimum supported iOS version
+IPHONEOS_DEPLOYMENT_TARGET = 15.0
+
+// App Icon Assets
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon
+
+// Enable BitCode for App Store releases (Deprecated in Xcode 14+)
+ENABLE_BITCODE = NO
+
+// Swift Version (Adjust to match your Xcode version, e.g., 5.9 for Xcode 15.3)
+SWIFT_VERSION = 5.9
+
+// Other Swift Flags (Xcode manages debug flags per configuration)
+OTHER_SWIFT_FLAGS = 
+
+// Code Signing
+CODE_SIGN_STYLE = Automatic
+
+// Framework Search Paths
+FRAMEWORK_SEARCH_PATHS = $(inherited)
+
+// Header Search Paths
+HEADER_SEARCH_PATHS = $(inherited)
+
+// Library Search Paths
+LIBRARY_SEARCH_PATHS = $(inherited)
+
+// Other Linker Flags
+OTHER_LDFLAGS = -ObjC
+
+// Excluded Architecture (for M1 Macs if needed)
+// EXCLUDED_ARCHS[sdk=iphonesimulator*] = arm64
