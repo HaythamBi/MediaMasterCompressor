@@ -1,10 +1,16 @@
 # CompressAll — iOS Photo & Video Compressor
 
-**Free to download · Ad-free · Built with AI-assisted development**
+**Free to download · Ad-free · Open source (MIT) · Built with AI-assisted development**
 
 CompressAll is a native iOS app for reclaiming storage by compressing photos and videos directly on the device. I built this personal project using AI-assisted software development, taking it from an idea through implementation, debugging, iteration, and App Store release.
 
 [View on the App Store](https://apps.apple.com/app/id6745790807)
+
+## Why I built CompressAll
+
+One day, I wanted to compress a video so I could share it with my wife. I searched the App Store for a free app that would do the job, but I couldn't find one that met my needs. Instead of settling for a paid app, I decided to build my own.
+
+That small, everyday problem became CompressAll: a free, ad-free iOS app that makes compressing photos and videos simple. I'm sharing the source under the MIT license so anyone can use it, learn from it, or improve it.
 
 ## Screenshots
 
@@ -54,4 +60,4 @@ Core photo and video compression takes place on-device. See the [privacy policy]
 
 ## License
 
-Copyright © 2025 Haytham Biadse. All rights reserved. This repository is a portfolio showcase; no open-source license is granted.
+CompressAll is open source under the [MIT License](LICENSE). You are welcome to use, modify, distribute, and contribute to the project. Issues and pull requests are welcome.
